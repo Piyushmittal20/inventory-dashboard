@@ -1,0 +1,97 @@
+Product ID,Product Name,Category,Supplier,Stock Quantity,Reorder Level,Unit Price (INR),Inventory Value (INR),Sales Last 30 Days,Lead Time (Days),Last Restocked Date,Customer/Supplier Feedback
+SKU-1000,Wireless Earbuds,Electronics,Prime Wholesale,102,71,237.93,24268.86,106,9,2026-05-07,"Average sales this month, stock levels holding steady."
+SKU-1001,Wireless Earbuds - Variant 2,Electronics,Metro Distributors,214,94,117.52,25149.28,99,9,2026-06-13,Feedback has been mixed but generally acceptable.
+SKU-1002,Bluetooth Speaker,Electronics,Apex Traders,343,49,57.02,19557.86,191,2,2026-04-22,Feedback has been mixed but generally acceptable.
+SKU-1003,Bluetooth Speaker - Variant 2,Electronics,Northstar Vendors,344,68,133.57,45948.08,169,17,2026-06-22,Packaging was excellent and product quality exceeded expectations.
+SKU-1004,Smartwatch,Electronics,Metro Distributors,50,74,245.89,12294.5,130,6,2026-05-17,"Product meets standard specifications, nothing unusual to report."
+SKU-1005,Smartwatch - Variant 2,Electronics,Apex Traders,387,79,143.01,55344.87,264,3,2026-04-14,"Supplier delivered ahead of schedule, very reliable partner."
+SKU-1006,USB-C Cable,Electronics,Northstar Vendors,263,66,47.47,12484.61,80,5,2026-05-18,"Average sales this month, stock levels holding steady."
+SKU-1007,USB-C Cable - Variant 2,Electronics,Apex Traders,389,73,138.94,54047.66,190,19,2026-05-24,"Slow moving item, sales have declined significantly this month."
+SKU-1008,Power Bank,Electronics,Unity Logistics,269,67,85.0,22865.0,214,9,2026-04-13,"Great value for money, will definitely restock this item."
+SKU-1009,Power Bank - Variant 2,Electronics,Global Supply Co.,279,45,241.49,67375.71,187,14,2026-05-27,"High demand item, restocking quickly resolved the shortage."
+SKU-1010,LED Desk Lamp,Electronics,Prime Wholesale,344,90,108.73,37403.12,128,13,2026-06-29,"Customers love this product, sales have been consistently strong."
+SKU-1011,LED Desk Lamp - Variant 2,Electronics,Apex Traders,80,27,183.61,14688.8,288,6,2026-05-27,Received several complaints about packaging damage during transit.
+SKU-1012,Basmati Rice 5kg,Groceries,Prime Wholesale,417,52,20.57,8577.69,61,6,2026-05-24,"Delivery was on schedule, no major issues encountered."
+SKU-1013,Basmati Rice 5kg - Variant 2,Groceries,Metro Distributors,448,66,179.74,80523.52,256,6,2026-06-23,"Excellent quality product, arrived well packaged and on time."
+SKU-1014,Cooking Oil 1L,Groceries,Northstar Vendors,41,96,54.42,2231.22,230,18,2026-05-16,Standard restock cycle completed without complications.
+SKU-1015,Cooking Oil 1L - Variant 2,Groceries,Prime Wholesale,484,42,153.08,74090.72,142,12,2026-06-08,Fast moving item with great customer satisfaction scores.
+SKU-1016,Green Tea Box,Groceries,Apex Traders,242,47,232.78,56332.76,44,7,2026-06-09,Product return rate is higher than acceptable this quarter.
+SKU-1017,Green Tea Box - Variant 2,Groceries,Global Supply Co.,285,81,137.14,39084.9,230,2,2026-07-06,"Top rated by customers, very few returns on this batch."
+SKU-1018,Organic Honey,Groceries,Global Supply Co.,115,96,215.88,24826.2,197,9,2026-06-10,"High demand item, restocking quickly resolved the shortage."
+SKU-1019,Organic Honey - Variant 2,Groceries,Metro Distributors,306,63,64.81,19831.86,159,10,2026-05-16,"Excellent quality product, arrived well packaged and on time."
+SKU-1020,Whole Wheat Atta,Groceries,Metro Distributors,51,31,66.69,3401.19,112,6,2026-05-12,"Excellent quality product, arrived well packaged and on time."
+SKU-1021,Whole Wheat Atta - Variant 2,Groceries,Unity Logistics,129,73,13.1,1689.9,223,2,2026-07-06,"Great value for money, will definitely restock this item."
+SKU-1022,Instant Noodles Pack,Groceries,Global Supply Co.,171,51,140.46,24018.66,246,5,2026-05-13,"Delivery was on schedule, no major issues encountered."
+SKU-1023,Instant Noodles Pack - Variant 2,Groceries,Global Supply Co.,254,57,95.11,24157.94,97,7,2026-04-12,"Product meets standard specifications, nothing unusual to report."
+SKU-1024,Cotton T-Shirt,Apparel,Apex Traders,123,78,50.7,6236.1,258,5,2026-06-18,"Delivery was on schedule, no major issues encountered."
+SKU-1025,Cotton T-Shirt - Variant 2,Apparel,Apex Traders,351,90,47.72,16749.72,127,8,2026-04-16,"Customers reported quality issues, considering a supplier review."
+SKU-1026,Denim Jeans,Apparel,Global Supply Co.,440,69,231.55,101882.0,297,4,2026-06-30,"Average sales this month, stock levels holding steady."
+SKU-1027,Denim Jeans - Variant 2,Apparel,Global Supply Co.,499,79,68.9,34381.1,253,13,2026-04-29,"Customers reported quality issues, considering a supplier review."
+SKU-1028,Winter Jacket,Apparel,Apex Traders,232,38,182.86,42423.52,130,2,2026-06-13,Received several complaints about packaging damage during transit.
+SKU-1029,Winter Jacket - Variant 2,Apparel,Global Supply Co.,421,44,6.24,2627.04,193,4,2026-04-18,Product return rate is higher than acceptable this quarter.
+SKU-1030,Running Shoes,Apparel,Apex Traders,67,52,126.0,8442.0,134,4,2026-06-20,Fast moving item with great customer satisfaction scores.
+SKU-1031,Running Shoes - Variant 2,Apparel,Prime Wholesale,442,41,64.78,28632.76,37,7,2026-05-17,"Customers reported quality issues, considering a supplier review."
+SKU-1032,Formal Shirt,Apparel,Unity Logistics,225,40,128.15,28833.75,283,16,2026-05-04,Product return rate is higher than acceptable this quarter.
+SKU-1033,Formal Shirt - Variant 2,Apparel,Unity Logistics,303,38,145.14,43977.42,191,18,2026-06-20,"Slow moving item, sales have declined significantly this month."
+SKU-1034,Sports Cap,Apparel,Unity Logistics,45,25,95.69,4306.05,232,6,2026-06-13,"Top rated by customers, very few returns on this batch."
+SKU-1035,Sports Cap - Variant 2,Apparel,Metro Distributors,94,79,213.99,20115.06,190,2,2026-05-01,"Excellent quality product, arrived well packaged and on time."
+SKU-1036,Non-Stick Pan,Home & Kitchen,Prime Wholesale,222,73,175.53,38967.66,173,19,2026-06-05,"Average sales this month, stock levels holding steady."
+SKU-1037,Non-Stick Pan - Variant 2,Home & Kitchen,Metro Distributors,489,21,84.02,41085.78,103,2,2026-06-28,Feedback has been mixed but generally acceptable.
+SKU-1038,Storage Containers,Home & Kitchen,Global Supply Co.,246,45,203.48,50056.08,12,8,2026-05-11,Standard restock cycle completed without complications.
+SKU-1039,Storage Containers - Variant 2,Home & Kitchen,Northstar Vendors,263,35,17.44,4586.72,142,3,2026-05-02,Packaging was excellent and product quality exceeded expectations.
+SKU-1040,Bed Sheet Set,Home & Kitchen,Northstar Vendors,50,44,42.99,2149.5,189,18,2026-05-16,Packaging was excellent and product quality exceeded expectations.
+SKU-1041,Bed Sheet Set - Variant 2,Home & Kitchen,Unity Logistics,490,79,85.03,41664.7,263,13,2026-07-02,"Top rated by customers, very few returns on this batch."
+SKU-1042,Blender,Home & Kitchen,Prime Wholesale,479,66,176.38,84486.02,143,14,2026-06-07,Fast moving item with great customer satisfaction scores.
+SKU-1043,Blender - Variant 2,Home & Kitchen,Metro Distributors,91,77,24.22,2204.02,228,10,2026-06-25,"Great value for money, will definitely restock this item."
+SKU-1044,Table Lamp,Home & Kitchen,Global Supply Co.,0,53,63.75,0.0,117,17,2026-04-09,Feedback has been mixed but generally acceptable.
+SKU-1045,Table Lamp - Variant 2,Home & Kitchen,Unity Logistics,271,80,185.78,50346.38,68,4,2026-04-22,"Delivery was on schedule, no major issues encountered."
+SKU-1046,Cutlery Set,Home & Kitchen,Northstar Vendors,85,76,88.76,7544.6,219,6,2026-05-21,"Top rated by customers, very few returns on this batch."
+SKU-1047,Cutlery Set - Variant 2,Home & Kitchen,Northstar Vendors,499,88,121.17,60463.83,217,17,2026-04-13,"Excellent quality product, arrived well packaged and on time."
+SKU-1048,Yoga Mat,Sports & Fitness,Metro Distributors,221,42,16.77,3706.17,245,6,2026-06-03,"Great value for money, will definitely restock this item."
+SKU-1049,Yoga Mat - Variant 2,Sports & Fitness,Global Supply Co.,146,77,127.75,18651.5,3,17,2026-06-13,Supplier delayed the shipment causing a stock shortage.
+SKU-1050,Dumbbell Set,Sports & Fitness,Global Supply Co.,475,51,235.36,111796.0,151,13,2026-05-18,"Product meets standard specifications, nothing unusual to report."
+SKU-1051,Dumbbell Set - Variant 2,Sports & Fitness,Prime Wholesale,444,70,206.06,91490.64,267,4,2026-05-03,Supplier delayed the shipment causing a stock shortage.
+SKU-1052,Resistance Bands,Sports & Fitness,Prime Wholesale,43,48,21.99,945.57,94,15,2026-07-05,"Great value for money, will definitely restock this item."
+SKU-1053,Resistance Bands - Variant 2,Sports & Fitness,Metro Distributors,214,27,99.42,21275.88,89,3,2026-06-30,"High demand item, restocking quickly resolved the shortage."
+SKU-1054,Cricket Bat,Sports & Fitness,Prime Wholesale,492,94,219.98,108230.16,216,5,2026-06-27,Fast moving item with great customer satisfaction scores.
+SKU-1055,Cricket Bat - Variant 2,Sports & Fitness,Global Supply Co.,176,55,96.14,16920.64,95,6,2026-06-25,"High demand item, restocking quickly resolved the shortage."
+SKU-1056,Football,Sports & Fitness,Prime Wholesale,354,49,226.13,80050.02,61,17,2026-04-09,"Customers love this product, sales have been consistently strong."
+SKU-1057,Football - Variant 2,Sports & Fitness,Apex Traders,176,31,239.84,42211.84,75,10,2026-04-27,Multiple customer complaints about durability of this product.
+SKU-1058,Skipping Rope,Sports & Fitness,Apex Traders,338,35,114.87,38826.06,98,13,2026-06-12,Feedback has been mixed but generally acceptable.
+SKU-1059,Skipping Rope - Variant 2,Sports & Fitness,Northstar Vendors,52,42,196.42,10213.84,38,14,2026-05-15,Packaging was excellent and product quality exceeded expectations.
+SKU-1060,Face Wash,Beauty & Personal Care,Global Supply Co.,222,24,185.57,41196.54,220,12,2026-04-23,"Supplier delivered ahead of schedule, very reliable partner."
+SKU-1061,Face Wash - Variant 2,Beauty & Personal Care,Metro Distributors,73,77,156.46,11421.58,252,7,2026-06-30,Fast moving item with great customer satisfaction scores.
+SKU-1062,Shampoo Bottle,Beauty & Personal Care,Unity Logistics,392,69,223.51,87615.92,193,6,2026-06-08,"Customers love this product, sales have been consistently strong."
+SKU-1063,Shampoo Bottle - Variant 2,Beauty & Personal Care,Prime Wholesale,320,36,237.08,75865.6,216,14,2026-07-03,"Supplier delivered ahead of schedule, very reliable partner."
+SKU-1064,Moisturizer Cream,Beauty & Personal Care,Unity Logistics,444,73,177.75,78921.0,201,20,2026-05-29,"High demand item, restocking quickly resolved the shortage."
+SKU-1065,Moisturizer Cream - Variant 2,Beauty & Personal Care,Apex Traders,241,77,186.54,44956.14,0,4,2026-04-21,"Excellent quality product, arrived well packaged and on time."
+SKU-1066,Sunscreen SPF50,Beauty & Personal Care,Unity Logistics,368,44,217.81,80154.08,116,7,2026-05-10,Fast moving item with great customer satisfaction scores.
+SKU-1067,Sunscreen SPF50 - Variant 2,Beauty & Personal Care,Global Supply Co.,316,66,223.33,70572.28,212,12,2026-06-01,Standard restock cycle completed without complications.
+SKU-1068,Hair Oil,Beauty & Personal Care,Northstar Vendors,401,66,159.2,63839.2,13,16,2026-06-06,"Slow moving item, sales have declined significantly this month."
+SKU-1069,Hair Oil - Variant 2,Beauty & Personal Care,Apex Traders,258,35,185.59,47882.22,11,11,2026-06-21,Product return rate is higher than acceptable this quarter.
+SKU-1070,Lip Balm,Beauty & Personal Care,Apex Traders,372,27,46.57,17324.04,163,9,2026-05-10,"Supplier delivered ahead of schedule, very reliable partner."
+SKU-1071,Lip Balm - Variant 2,Beauty & Personal Care,Apex Traders,356,60,68.69,24453.64,144,10,2026-06-04,"High demand item, restocking quickly resolved the shortage."
+SKU-1072,Notebook Pack,Stationery,Global Supply Co.,239,48,37.63,8993.57,34,7,2026-04-16,"High demand item, restocking quickly resolved the shortage."
+SKU-1073,Notebook Pack - Variant 2,Stationery,Northstar Vendors,449,29,233.52,104850.48,241,14,2026-07-02,"Excellent quality product, arrived well packaged and on time."
+SKU-1074,Gel Pen Set,Stationery,Northstar Vendors,64,37,246.88,15800.32,176,12,2026-04-13,"Product meets standard specifications, nothing unusual to report."
+SKU-1075,Gel Pen Set - Variant 2,Stationery,Northstar Vendors,314,46,144.42,45347.88,97,10,2026-07-06,Packaging was excellent and product quality exceeded expectations.
+SKU-1076,Sticky Notes,Stationery,Prime Wholesale,475,88,249.93,118716.75,258,6,2026-05-15,Supplier delayed the shipment causing a stock shortage.
+SKU-1077,Sticky Notes - Variant 2,Stationery,Global Supply Co.,144,97,55.24,7954.56,0,20,2026-05-23,"Item performs as expected, no significant customer complaints."
+SKU-1078,Desk Organizer,Stationery,Northstar Vendors,368,51,16.49,6068.32,94,9,2026-05-29,"Average sales this month, stock levels holding steady."
+SKU-1079,Desk Organizer - Variant 2,Stationery,Northstar Vendors,117,22,132.44,15495.48,267,2,2026-05-14,"Slow moving item, sales have declined significantly this month."
+SKU-1080,Highlighter Pack,Stationery,Northstar Vendors,250,76,149.54,37385.0,254,16,2026-06-14,Feedback has been mixed but generally acceptable.
+SKU-1081,Highlighter Pack - Variant 2,Stationery,Northstar Vendors,65,94,57.18,3716.7,191,3,2026-05-30,"Average sales this month, stock levels holding steady."
+SKU-1082,Whiteboard Marker,Stationery,Metro Distributors,334,70,226.52,75657.68,248,7,2026-04-10,"Slow moving item, sales have declined significantly this month."
+SKU-1083,Whiteboard Marker - Variant 2,Stationery,Unity Logistics,50,24,200.14,10007.0,137,18,2026-04-24,Standard restock cycle completed without complications.
+SKU-1084,Building Blocks Set,Toys,Global Supply Co.,33,25,125.69,4147.77,204,12,2026-05-25,"Customers love this product, sales have been consistently strong."
+SKU-1085,Building Blocks Set - Variant 2,Toys,Prime Wholesale,150,74,148.27,22240.5,7,5,2026-07-03,"Customers love this product, sales have been consistently strong."
+SKU-1086,Remote Control Car,Toys,Apex Traders,154,51,47.22,7271.88,121,20,2026-06-18,Supplier delayed the shipment causing a stock shortage.
+SKU-1087,Remote Control Car - Variant 2,Toys,Global Supply Co.,169,80,12.79,2161.51,0,6,2026-06-25,"Great value for money, will definitely restock this item."
+SKU-1088,Puzzle 500pc,Toys,Prime Wholesale,77,64,83.79,6451.83,281,16,2026-04-12,"Top rated by customers, very few returns on this batch."
+SKU-1089,Puzzle 500pc - Variant 2,Toys,Unity Logistics,318,67,19.96,6347.28,25,5,2026-07-06,"Customers love this product, sales have been consistently strong."
+SKU-1090,Action Figure,Toys,Metro Distributors,179,98,136.46,24426.34,55,15,2026-06-09,Fast moving item with great customer satisfaction scores.
+SKU-1091,Action Figure - Variant 2,Toys,Unity Logistics,364,45,13.99,5092.36,6,4,2026-06-14,Standard restock cycle completed without complications.
+SKU-1092,Board Game,Toys,Global Supply Co.,273,57,135.49,36988.77,14,6,2026-06-09,"Excellent quality product, arrived well packaged and on time."
+SKU-1093,Board Game - Variant 2,Toys,Metro Distributors,230,63,62.14,14292.2,12,5,2026-06-27,Feedback has been mixed but generally acceptable.
+SKU-1094,Soft Plush Toy,Toys,Apex Traders,110,53,141.65,15581.5,235,20,2026-05-26,"Top rated by customers, very few returns on this batch."
+SKU-1095,Soft Plush Toy - Variant 2,Toys,Northstar Vendors,281,83,144.84,40700.04,228,2,2026-05-15,"Top rated by customers, very few returns on this batch."
